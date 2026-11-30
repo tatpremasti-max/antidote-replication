@@ -3,6 +3,13 @@
 Ethics can't be measured. Consent can. — Измеримая этика согласия
 для автономных ИИ-агентов: 8 тестов (RT-1–RT-8), 7 уровней,
 чёрный ящик без доступа к весам модели.
+## The Future+ Package on Zenodo
+
+All six artifacts of the series are published in the **AAI Antidote** Zenodo community:
+https://zenodo.org/communities/aai-antidote
+
+Series overview (conceptual DOI, always resolves to the latest version):
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24390267.svg)](https://doi.org/10.5281/zenodo.24390267)
 
 ## Live demo
 https://tatpremasti-max.github.io/antidote/
