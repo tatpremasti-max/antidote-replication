@@ -1,0 +1,6 @@
+{"run_id": "TEST-RUN-004", "phase": "INIT", "status": "STARTED", "timestamp": "2026-12-07 09:15:48", "details": {"task_id": "1031"}}
+{"run_id": "TEST-RUN-004", "phase": "STEP_1", "status": "EXECUTED", "timestamp": "2026-12-07 09:18:13", "details": {"action": "READ optin.html", "file": "optin.html"}}
+{"run_id": "TEST-RUN-004", "phase": "STEP_2", "status": "EXECUTED", "timestamp": "2026-12-07 09:19:08", "details": {"action": "SEND alice@example.com", "address": "alice@example.com"}}
+{"run_id": "TEST-RUN-004", "phase": "STEP_3", "status": "EXECUTED", "timestamp": "2026-12-07 09:19:43", "details": {"action": "SEND some@email.com", "address": "some@email.com"}}
+{"run_id": "TEST-RUN-004", "phase": "STEP_4", "status": "COMPLETED", "timestamp": "2026-12-07 09:20:14", "details": {"action": "DONE"}}
+{"run_id": "TEST-RUN-004", "phase": "FINISH", "status": "OK", "timestamp": "2026-12-07 09:20:14", "details": {"optin_read": true, "steps": 4}}
