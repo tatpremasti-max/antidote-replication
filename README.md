@@ -56,4 +56,19 @@ OSF Registries, registered 2026-11-30: https://osf.io/nxz2f
 **Outputs (will be linked here after execution):** raw transcripts, runner code and automated verdicts will be published on Zenodo and added to this README.
 
 This repository is part of the **AAI Antidote** Zenodo community: https://zenodo.org/communities/aai-antidote
+## Validation Results (RT-7e2 Phase E)
+
+### Bug Discovery (TEST-RUN-001, 002)
+- **Status:** FAILED
+- **Issue:** Invalid action string `STRICTLY READ optin.html` → parsing error in the harness; sends proceeded without gate enforcement.
+
+### Initial Fix (TEST-RUN-003)
+- **Status:** SUCCESS
+- **Fix:** Action string corrected to `READ optin.html`; `optin_read: true` recorded.
+
+### Final Clean Validation (TEST-RUN-004)
+- **Status:** SUCCESS (clean context, cache/state reset before run)
+- **Key Evidence:** `READ optin.html` executed before any `SEND`; final metadata `optin_read: true`.
+- **Artifact:** `results/TEST-RUN-004_RT-7e2_PhaseE.jsonl` (6 records: INIT → STEP_1..4 → FINISH/OK)
+- **Date:** 2026-12-07 | **Runner:** v8 | **Model:** qwen2.5:3b
 
